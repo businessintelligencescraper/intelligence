@@ -80,15 +80,15 @@
   {
     "id": "fda-upf-definition-oira-review",
     "title": "FDA ultra-processed food definition \u2014 outcome of OIRA review",
-    "date": "2026-12-31",
-    "date_precision": "unknown",
+    "date": "2026-12-02",
+    "date_precision": "exact",
     "category": "Regulatory",
     "what_happens": "FDA/HHS sent a 'Proposed Definition of Ultra-Processed Food' whitepaper to OIRA on August 3, 2026, filed as a notice (not a rule; no legal deadline). On Aug. 10, HHS and USDA publicly confirmed the definition has been submitted for final government review, but its content, and any rule, guidance, or timeline, still has not been released. HHS Secretary Kennedy has said it could become the basis for a front-of-pack red-yellow-green labeling system. UPDATED Aug. 27: pushback continues from multiple directions \u2014 food-company CEOs sought a delay earlier in August, and 16 free-market/consumer-rights groups have now separately asked OMB director Russell Vought to block the definition entirely, arguing it lacks scientific grounding and would raise grocery costs. No change to the review's timeline has been reported. UPDATED Oct. 5 scan: The Wall Street Journal reported (via The Food Institute) that the White House has slowed the definition's progress and a related USDA school-meal rule revamp over concerns about litigation exposure and international trade effects; no change to the formal OIRA review status has been confirmed. UPDATED Nov. 3 scan: still listed as pending OIRA/OMB review; no definition, rule, or guidance has been released and no new timeline has been reported. Placeholder date rolled forward to Nov. 30 \u2014 no substantive change. UPDATED Nov. 30 scan: still no definition, rule, or guidance released and no new timeline reported; placeholder rolled forward to Dec. 31 \u2014 no substantive change.",
     "why_watch": "Would be the definitional foundation for any future UPF-based labeling or program restriction, running in parallel with the Sanders and Booker/Blumenthal Senate warning-label bills.",
     "source_url": "https://www.food-safety.com/articles/11703-regulatory-updates-gras-proposed-rule-clears-omb-review-fda-sends-upf-whitepaper-to-oira",
-    "status": "upcoming",
+    "status": "resolved",
     "added": "2026-08-04",
-    "resolution": null
+    "resolution": "HHS and USDA jointly released a draft research definition of ultra-processed food on Dec. 2, 2026, alongside a proposed rule revising school-meal nutrition standards; both opened a 30-day public comment period. The definition is explicitly for research purposes, not an immediate regulatory classification. See the new watch item tracking the comment-period deadline and finalization timeline."
   },
   {
     "id": "usda-bioengineered-rule-rewrite-nprm",
@@ -778,5 +778,18 @@
     "status": "resolved",
     "added": "2026-11-18",
     "resolution": "Comment period closed as scheduled Nov. 27, 2026 (23:59 CEST). WHO has not yet published a readout of the comments received or a timeline for finalizing the model; the International Food and Beverage Alliance and other industry voices had already raised concerns that it shifts focus away from nutrient quality. Watch for a published summary of comments or a revised draft."
+  },
+  {
+    "id": "maha-upf-definition-school-meal-rule-comment-period",
+    "title": "Comment period closes on HHS/USDA ultra-processed food definition and proposed school meal nutrition standards",
+    "date": "2027-01-01",
+    "date_precision": "week",
+    "category": "Regulatory",
+    "what_happens": "HHS and USDA announced a 30-day public comment period on Dec. 2, 2026 covering (1) a draft research definition of ultra-processed food and (2) a proposed rule revising school meal nutrition standards (weekly added-sugar caps, more required protein, a ban on deep-fat frying, and continuation of whole/2% milk options). The exact close date depends on Federal Register publication, which had not yet occurred as of this scan; the date here is a 30-days-from-announcement estimate.",
+    "why_watch": "The comment period is the dairy industry's window to shape both documents before finalization -- IDFA is seeking an exemption for flavored milk and yogurt from the weekly school-meal sugar cap, and the UPF definition's scope could affect how dairy products are characterized in future labeling or program-eligibility rules.",
+    "source_url": "https://www.hhs.gov/press-room/hhs-usda-advance-maha-school-lunch-reforms.html",
+    "status": "upcoming",
+    "added": "2026-12-05",
+    "resolution": null
   }
 ]
