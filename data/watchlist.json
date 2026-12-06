@@ -782,12 +782,12 @@
   {
     "id": "maha-upf-definition-school-meal-rule-comment-period",
     "title": "Comment period closes on HHS/USDA ultra-processed food definition and proposed school meal nutrition standards",
-    "date": "2027-01-01",
-    "date_precision": "week",
+    "date": "2027-01-04",
+    "date_precision": "exact",
     "category": "Regulatory",
-    "what_happens": "HHS and USDA announced a 30-day public comment period on Dec. 2, 2026 covering (1) a draft research definition of ultra-processed food and (2) a proposed rule revising school meal nutrition standards (weekly added-sugar caps, more required protein, a ban on deep-fat frying, and continuation of whole/2% milk options). The exact close date depends on Federal Register publication, which had not yet occurred as of this scan; the date here is a 30-days-from-announcement estimate.",
+    "what_happens": "HHS and USDA announced a 30-day public comment period on Dec. 2, 2026 covering (1) a draft research definition of ultra-processed food and (2) a proposed rule revising school meal nutrition standards (weekly added-sugar caps, more required protein, a ban on deep-fat frying, and continuation of whole/2% milk options). UPDATED Dec. 6 scan: trade press (FoodNavigator-USA) now confirms the comment period closes Jan. 4, 2027; the School Nutrition Association has asked USDA to extend that window to 120 days, arguing it overlaps with winter school holidays. No decision on the extension request has been reported.",
     "why_watch": "The comment period is the dairy industry's window to shape both documents before finalization -- IDFA is seeking an exemption for flavored milk and yogurt from the weekly school-meal sugar cap, and the UPF definition's scope could affect how dairy products are characterized in future labeling or program-eligibility rules.",
-    "source_url": "https://www.hhs.gov/press-room/hhs-usda-advance-maha-school-lunch-reforms.html",
+    "source_url": "https://www.foodnavigator.com/Article/2026/12/04/us-school-meal-changes-put-food-makers-on-notice/",
     "status": "upcoming",
     "added": "2026-12-05",
     "resolution": null
