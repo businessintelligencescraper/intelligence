@@ -169,19 +169,6 @@
     "resolution": null
   },
   {
-    "id": "canada-retaliatory-tariffs-response",
-    "title": "Canada's promised dollar-for-dollar retaliatory tariffs on US goods",
-    "date": "2026-09-08",
-    "date_precision": "exact",
-    "category": "Regulatory",
-    "what_happens": "Canada's dollar-for-dollar retaliatory tariffs take effect Sept. 8 on more than 700 US goods worth roughly $20 billion. UPDATED Aug 25: Canada published the full list and rates \u2014 dairy and cheese products face 25% duties (steel and aluminum 50%, most other goods 15%), alongside appliances, agricultural equipment, pulp/paper and electronics. PM Carney and Trade Minister LeBlanc confirmed the list; talks collapsed when Washington's final demands \"asked too much and offered too little,\" after Canada had offered to drop remaining steel/aluminum/auto retaliatory tariffs and press provinces to restore US alcohol sales. UPDATED Aug 25 (3pm scan): Trade press (The Western Producer, The Dairy Site) reports the published list breaks the dairy category into two distinct rates, not a flat 25%: milk, cream and dairy ingredients (whey, caseinates, lactose) are hit at 50%, while finished cheese carries the 25% rate. Total value of Canada's package is reported as roughly $20 billion (CNBC) to $27.6 billion (Western Producer) depending on how the U.S. tariffs being mirrored are counted; Canada separately announced a support package for affected workers and businesses worth C$7.5 billion. UPDATED Sept. 7 scan (evening, ET): No pause or delay has been reported; Bloomberg and other wire coverage published today confirm Canada remains on track to impose the tariffs at 12:01 a.m. Sept. 8 as scheduled. PM Carney reiterated in a Sept. 3 interview that Canada is open to resuming talks \"when the Americans are ready,\" pushing back on US Commerce Secretary Lutnick's characterization of the state of negotiations, but no new talks or resumed-negotiation date have been announced.",
-    "why_watch": "Dairy exposure is uneven, not a flat 25% across the category: ingredient/powder exporters (whey, caseinates, lactose, milk/cream) face the steeper 50% rate, while cheese exporters face 25% \u2014 a materially different exposure picture for ingredient-heavy vs. finished-product exporters ahead of the Sept. 8 effective date. UPDATED Aug 24: NMPF and USDEC publicly thanked the Administration for continuing to press Canada and urged a return to the table, while flagging two longer-running USMCA compliance grievances \u2014 chronic underfill of Canada's dairy tariff-rate quotas and Canada's use of loopholes on dairy protein exports \u2014 that run on a separate track from the Sept. 8 retaliation deadline and could keep this dispute active regardless of how that deadline resolves.",
-    "source_url": "https://www.cnbc.com/2026/08/25/canada-trump-tariffs-trade-carney-leblanc.html",
-    "status": "resolved",
-    "added": "2026-08-22",
-    "resolution": "Canada's dollar-for-dollar retaliatory tariffs took effect as scheduled at 12:01 a.m. Sept. 8, 2026: 50% on US milk/cream/dairy ingredients, 25% on finished cheese. No resumed-talks date announced. See 2026-09-08-canada-retaliatory-tariffs-dairy-effective."
-  },
-  {
     "id": "codex-ccmmp11-public-meeting",
     "title": "US Codex Office public meeting on 11th Session of the Codex Committee on Milk and Milk Products",
     "date": "2026-09-17",
