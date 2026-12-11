@@ -778,5 +778,18 @@
     "status": "upcoming",
     "added": "2026-12-05",
     "resolution": null
+  },
+  {
+    "id": "garelick-farms-east-greenbush-sewer-deadline",
+    "title": "Deadline for Garelick Farms to fix wastewater overload or submit county-sewer relocation plan",
+    "date": "2027-02-26",
+    "date_precision": "exact",
+    "category": "Sustainability",
+    "what_happens": "East Greenbush, NY's Town Board has given Garelick Farms (Dairy Farmers of America) until Feb. 26, 2027 to resolve wastewater-system overload caused by dairy-product discharge, or submit a written plan to move the plant onto Rensselaer County's sewer system. The plant has no sewer line currently connecting to the county system; county staff believe the county system could absorb the extra waste, but a connection project would be substantial.",
+    "why_watch": "A missed deadline could lead the town to cut the plant's sewer access -- a severe operational-risk precedent for dairy processors over wastewater compliance that other host municipalities could point to.",
+    "source_url": "https://www.wamc.org/news/2026-12-10/east-greenbush-dairy-plant-wastewater-garelick-farms",
+    "status": "upcoming",
+    "added": "2026-12-11",
+    "resolution": null
   }
 ]
