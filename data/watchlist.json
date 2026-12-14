@@ -791,5 +791,18 @@
     "status": "upcoming",
     "added": "2026-12-11",
     "resolution": null
+  },
+  {
+    "id": "ca-sb54-pro-plan-decision",
+    "title": "CalRecycle decision on Circular Action Alliance's SB 54 Program Plan",
+    "date": "2026-12-28",
+    "date_precision": "week",
+    "category": "Sustainability",
+    "what_happens": "Circular Action Alliance (California's sole registered packaging producer responsibility organization) submitted its revised SB 54 Program Plan to CalRecycle on Oct. 13, 2026 after public comment. State regulations give CalRecycle roughly 75 days to approve, conditionally approve, or reject the plan -- a window that lands around late December, just ahead of SB 54's Jan. 1, 2027 implementation date.",
+    "why_watch": "SB 54 is the broadest of the seven state packaging-EPR laws and reaches all packaging placed on the California market, including dairy tubs, cups and cartons; a rejection or conditional approval so close to the Jan. 1, 2027 start date would create compliance uncertainty for producers nationally, since California's program plan sets practical requirements many manufacturers apply across their US packaging.",
+    "source_url": "https://www.wastedive.com/news/circular-action-alliance-submits-revised-california-program-plan-sb54/832994/",
+    "status": "upcoming",
+    "added": "2026-12-14",
+    "resolution": null
   }
 ]
