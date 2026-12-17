@@ -26,19 +26,6 @@
     "resolution": null
   },
   {
-    "id": "senate-ag-farm-bill-markup",
-    "title": "Senate Agriculture Committee markup of Farm Bill 2.0 (Agricultural Act of 2026)",
-    "date": "2026-09-16",
-    "date_precision": "exact",
-    "category": "Legislative",
-    "what_happens": "Committee vote failed 10-11 on Aug. 6 over an unrelated SNAP payment-error-rate dispute (dairy title was not the sticking point). UPDATED Sept. 7 scan: trade-press reporting (Politico Pro, Farm Policy News) now names Sept. 15 specifically \u2014 the day after the Senate returns from recess \u2014 as the date Chairman Boozman plans to reconvene the committee for the retry vote, tightening this from a 'week of' estimate to a specific day; no formal committee notice has been issued yet and the date could still slip if absent GOP Sens. McConnell or Tuberville are not back. UPDATED Sept. 15 scan: the retry markup has slipped one day \u2014 Agri-Pulse now reports the committee is scheduled to reconvene Wednesday, Sept. 16 at 3:30 p.m. ET in the Russell Senate Office Building, not Sept. 15 as earlier reporting indicated. Sen. McConnell is reported returning to work this week after his recovery absence, addressing one of the two attendance risks flagged earlier; Sen. Tuberville's status is unconfirmed.",
-    "why_watch": "Mandatory dairy-manufacturer cost/yield reporting tied to FMMO pricing, plus reauthorization of the Dairy Indemnity Payment Program and Dairy Promotion and Research Board through 2031, remain pending in the stalled bill.",
-    "source_url": "https://www.agri-pulse.com/articles/25237-senate-ag-committee-to-vote-on-farm-bill-as-soon-as-wednesday",
-    "status": "resolved",
-    "added": "2026-08-04",
-    "resolution": "Committee reconvened Wednesday, Sept. 16 (one day later than the Sept. 15 date reported earlier in the week) and passed the Agricultural Act of 2026 12-11 along party lines, with Sen. McConnell back on the panel. Sens. Ernst and Grassley objected to the closed amendment process but did not block passage. The dairy title -- reauthorization of the Dairy Forward Pricing Program, Dairy Indemnity Payment Program and Dairy Promotion and Research Board through 2031, plus mandatory dairy-manufacturer cost/yield reporting tied to FMMO pricing -- survived unchanged. Bill advances to the full Senate floor; see companion watch item for the next step."
-  },
-  {
     "id": "ny-food-date-labeling-veto-window",
     "title": "New York Governor's decision on the Food Date Labeling Reform Act",
     "date": "2026-12-31",
@@ -232,19 +219,6 @@
     "status": "resolved",
     "added": "2026-09-03",
     "resolution": "Signed by Gov. Newsom on Sept. 28, 2026, two days ahead of the Sept. 30 deadline, per the official gubernatorial press release (gov.ca.gov, URL-dated 2026-09-28). Creates a voluntary \"Non-Ultraprocessed Certified\" seal overseen by CDPH; third-party certifiers must be accredited by June 1, 2029, with recertification every three years."
-  },
-  {
-    "id": "pack-act-rmaa-full-committee-markup",
-    "title": "Full House Energy & Commerce Committee markup of the PACK Act and Recycled Materials Attribution Act",
-    "date": "2026-09-16",
-    "date_precision": "exact",
-    "category": "Legislative",
-    "what_happens": "The Commerce, Manufacturing and Trade Subcommittee voice-voted to advance the PACK Act (H.R. 6832) and the Recycled Materials Attribution Act (H.R. 7502) to the full Energy and Commerce Committee on Sept. 1, 2026. No full-committee markup date has been scheduled yet.",
-    "why_watch": "Would set the next step toward a federal preemption framework for packaging 'recyclable'/'recycled content' claims; environmental advocates are contesting the mass-balance accounting provision as the bills move forward.",
-    "source_url": "https://resource-recycling.com/policy-now/2026/09/01/house-subcommittee-advances-pack-act/",
-    "status": "resolved",
-    "added": "2026-09-04",
-    "resolution": "Full committee markup occurred Sept. 16, 2026: House Energy & Commerce Committee advanced both the PACK Act and the Recycled Materials Attribution Act to the full House floor as part of a bipartisan 16-bill markup. No House floor vote date set yet -- see companion watch item."
   },
   {
     "id": "epa-wotus-supplemental-comment-period",
