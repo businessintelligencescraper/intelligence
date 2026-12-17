@@ -28,12 +28,12 @@
   {
     "id": "ny-food-date-labeling-veto-window",
     "title": "New York Governor's decision on the Food Date Labeling Reform Act",
-    "date": "2026-12-31",
-    "date_precision": "unknown",
+    "date": "2027-01-07",
+    "date_precision": "week",
     "category": "Legislative",
-    "what_happens": "A7291B/S7618B passed both houses of the NY Legislature on June 2, 2026 and awaits presentment and the Governor's signature or veto; under NY procedure the Legislature can hold delivery until year-end, giving a statutory backstop of Dec. 31, 2026, with no presentment date yet reported. The bill would replace confusing 'sell by' dates with uniform 'Use By' (safety) and 'Best if Used By' (quality) labels on food produced after July 1, 2028; infant formula and alcoholic beverages are exempted.",
+    "what_happens": "A7291B/S7618B was formally delivered to Gov. Hochul on Dec. 8, 2026, along with two other food bills; because the Legislature has adjourned for the year, she has roughly 30 days from delivery to sign or veto, putting the deadline around Jan. 7, 2027 -- no action by then is a pocket veto. The bill would replace confusing 'sell by' dates with uniform 'Use By' (safety) and 'Best if Used By' (quality) labels on food produced after July 1, 2028; infant formula and alcoholic beverages are exempted.",
     "why_watch": "Would make New York the first state with a uniform two-tier date-labeling standard, a likely template nationally; the 2028 compliance date means packaging and labeling lead-time decisions start well before then.",
-    "source_url": "https://www.nysenate.gov/legislation/bills/2025/A7291/amendment/B",
+    "source_url": "https://www.khlaw.com/three-food-related-bills-await-new-york-governors-signature",
     "status": "upcoming",
     "added": "2026-08-09",
     "resolution": null
@@ -41,12 +41,12 @@
   {
     "id": "ny-infant-formula-heavy-metal-testing-veto-window",
     "title": "New York Governor's decision on the infant formula/baby food heavy-metal testing and disclosure bill",
-    "date": "2026-12-31",
-    "date_precision": "unknown",
+    "date": "2027-01-07",
+    "date_precision": "week",
     "category": "Legislative",
-    "what_happens": "A9026/S8701 passed both houses of the NY Legislature (reported mid-2026) and would require infant formula and baby food manufacturers to test monthly for lead, arsenic, cadmium and mercury and publicly disclose results; it awaits presentment and the Governor's signature or veto. As with New York's other pending food bills, the Legislature can hold delivery until year-end, giving a statutory backstop of Dec. 31, 2026; no presentment date has been reported yet. Consumer Reports and state legislators are pushing for a signature, while the infant-formula industry is expected to lobby for a veto. UPDATED Sept. 16 scan: State Sen. Michelle Hinchey publicly cited DOJ's Sept. 14 decision to settle (rather than criminally prosecute) contamination allegations against infant-formula maker Abbott for $385M as new grounds to press Gov. Hochul to sign this bill; no presentment date or gubernatorial action has been reported yet.",
+    "what_happens": "A9026/S8701 passed both houses of the NY Legislature (reported mid-2026) and would require infant formula and baby food manufacturers to test monthly for lead, arsenic, cadmium and mercury and publicly disclose results; it awaits presentment and the Governor's signature or veto. As with New York's other pending food bills, the Legislature can hold delivery until year-end, giving a statutory backstop of Dec. 31, 2026; no presentment date has been reported yet. Consumer Reports and state legislators are pushing for a signature, while the infant-formula industry is expected to lobby for a veto. UPDATED Sept. 16 scan: State Sen. Michelle Hinchey publicly cited DOJ's Sept. 14 decision to settle (rather than criminally prosecute) contamination allegations against infant-formula maker Abbott for $385M as new grounds to press Gov. Hochul to sign this bill; no presentment date or gubernatorial action has been reported yet. UPDATED Dec. 17 scan: the bill was formally delivered to Gov. Hochul on Dec. 8, 2026 along with two other food bills (date labeling and a restaurant sodium-warning bill); with the Legislature adjourned, she has roughly 30 days from delivery to act, putting the decision window around Jan. 7, 2027.",
     "why_watch": "A third pending New York food-safety/disclosure bill awaiting Hochul's signature alongside the GRAS-disclosure and date-labeling bills; would make New York the first state to mandate heavy-metal testing and disclosure for infant formula, a precedent-setting model for ingredient-safety transparency that trade groups elsewhere would watch closely.",
-    "source_url": "https://advocacy.consumerreports.org/press_release/consumer-reports-statement-new-york-legislature-passes-landmark-legislation-requiring-heavy-metal-testing-and-disclosure-for-infant-formula-and-baby-food/",
+    "source_url": "https://www.khlaw.com/three-food-related-bills-await-new-york-governors-signature",
     "status": "upcoming",
     "added": "2026-08-16",
     "resolution": null
@@ -154,19 +154,6 @@
     "status": "upcoming",
     "added": "2026-08-20",
     "resolution": null
-  },
-  {
-    "id": "codex-ccmmp11-public-meeting",
-    "title": "US Codex Office public meeting on 11th Session of the Codex Committee on Milk and Milk Products",
-    "date": "2026-09-17",
-    "date_precision": "exact",
-    "category": "Regulatory",
-    "what_happens": "USDA/FDA's U.S. Codex Office holds a public meeting to brief stakeholders and take comment on the draft U.S. position ahead of CCMMP11, which then convenes by written correspondence Sept. 29-Oct. 29, 2026.",
-    "why_watch": "Sets the US negotiating position on international dairy compositional and labeling standards; a formal channel for industry (including individual processors) to weigh in before the US position is finalized.",
-    "source_url": "https://www.federalregister.gov/documents/2026/08/20/2026-17044/codex-alimentarius-commission-meeting-of-the-codex-committee-on-milk-and-milk-products",
-    "status": "resolved",
-    "added": "2026-08-26",
-    "resolution": "Public meeting held via video teleconference as scheduled, 1-3pm ET Sept. 17, 2026, to brief stakeholders and take comment on the draft U.S. position ahead of CCMMP11. As is typical for this kind of stakeholder input session, no substantive readout or outcome has been publicly reported; CCMMP11 itself convenes by written correspondence Sept. 29-Oct. 29, 2026."
   },
   {
     "id": "hhs-depend-first-awards",
