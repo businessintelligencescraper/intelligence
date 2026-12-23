@@ -34,9 +34,9 @@
     "what_happens": "A7291B/S7618B was formally delivered to Gov. Hochul on Dec. 8, 2026, along with two other food bills; because the Legislature has adjourned for the year, she has roughly 30 days from delivery to sign or veto, putting the deadline around Jan. 7, 2027 -- no action by then is a pocket veto. The bill would replace confusing 'sell by' dates with uniform 'Use By' (safety) and 'Best if Used By' (quality) labels on food produced after July 1, 2028; infant formula and alcoholic beverages are exempted.",
     "why_watch": "Would make New York the first state with a uniform two-tier date-labeling standard, a likely template nationally; the 2028 compliance date means packaging and labeling lead-time decisions start well before then.",
     "source_url": "https://www.khlaw.com/three-food-related-bills-await-new-york-governors-signature",
-    "status": "upcoming",
+    "status": "resolved",
     "added": "2026-08-09",
-    "resolution": null
+    "resolution": "Gov. Hochul signed the Food Date Labeling Act (S.7618B/A.7291B) on Dec. 19, 2026, ahead of the ~Jan. 7, 2027 statutory deadline, contingent on a future chapter amendment exempting dietary supplements."
   },
   {
     "id": "ny-infant-formula-heavy-metal-testing-veto-window",
@@ -47,9 +47,9 @@
     "what_happens": "A9026/S8701 passed both houses of the NY Legislature (reported mid-2026) and would require infant formula and baby food manufacturers to test monthly for lead, arsenic, cadmium and mercury and publicly disclose results; it awaits presentment and the Governor's signature or veto. As with New York's other pending food bills, the Legislature can hold delivery until year-end, giving a statutory backstop of Dec. 31, 2026; no presentment date has been reported yet. Consumer Reports and state legislators are pushing for a signature, while the infant-formula industry is expected to lobby for a veto. UPDATED Sept. 16 scan: State Sen. Michelle Hinchey publicly cited DOJ's Sept. 14 decision to settle (rather than criminally prosecute) contamination allegations against infant-formula maker Abbott for $385M as new grounds to press Gov. Hochul to sign this bill; no presentment date or gubernatorial action has been reported yet. UPDATED Dec. 17 scan: the bill was formally delivered to Gov. Hochul on Dec. 8, 2026 along with two other food bills (date labeling and a restaurant sodium-warning bill); with the Legislature adjourned, she has roughly 30 days from delivery to act, putting the decision window around Jan. 7, 2027.",
     "why_watch": "A third pending New York food-safety/disclosure bill awaiting Hochul's signature alongside the GRAS-disclosure and date-labeling bills; would make New York the first state to mandate heavy-metal testing and disclosure for infant formula, a precedent-setting model for ingredient-safety transparency that trade groups elsewhere would watch closely.",
     "source_url": "https://www.khlaw.com/three-food-related-bills-await-new-york-governors-signature",
-    "status": "upcoming",
+    "status": "resolved",
     "added": "2026-08-16",
-    "resolution": null
+    "resolution": "Gov. Hochul signed the Baby Food and Infant Formula Safety and Transparency Act (S.8701A/A.9026A) on Dec. 19, 2026, ahead of the ~Jan. 7, 2027 statutory deadline, as part of the same four-bill package."
   },
   {
     "id": "fda-gras-rule-comment-period-closes",
@@ -125,9 +125,9 @@
     "what_happens": "FDA proposed revoking 18 standards of identity for dairy products in July 2025 (RIN 0910-AJ11); the 2026 Unified Regulatory Agenda targets final rules on this and a companion revocation covering other food categories for November 2026. UPDATED Nov. 3 scan: no final rule has been published yet as of early November; the entry's placeholder date rolls forward within the targeted month pending actual Federal Register publication. UPDATED Nov. 30 scan: the November 2026 Unified Agenda target has now lapsed with still no final rule published in the Federal Register; date moved to Dec. 31 as the next rough placeholder \u2014 no substantive change. Note: a separate, already-final FDA rule allowing salt substitutes in standardized foods (effective Dec. 12, 2026) also touches dairy standards of identity for cheese and sour cream but is a distinct, narrower action tracked on this list's own companion items.",
     "why_watch": "Would remove mandatory compositional/formulation requirements for multiple dairy product categories, giving manufacturers more formulation flexibility while changing the baseline other companies' product and private-label claims are measured against.",
     "source_url": "https://www.federalregister.gov/documents/2025/07/17/2025-13424/proposal-to-revoke-18-standards-of-identity-for-dairy-products",
-    "status": "upcoming",
+    "status": "resolved",
     "added": "2026-08-11",
-    "resolution": null
+    "resolution": "FDA published the final rule in the Dec. 22, 2026 Federal Register (document 2026-26055), revoking standards of identity for 12 of the 18 originally proposed dairy products; effective ~60 days after publication."
   },
   {
     "id": "epcra-manure-exemption-dc-circuit-appeal",
