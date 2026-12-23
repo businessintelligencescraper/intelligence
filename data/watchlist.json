@@ -730,15 +730,15 @@
   {
     "id": "farm-bill-trump-signature-window",
     "title": "President Trump's expected signature on the Farm, Food and National Security Act of 2026",
-    "date": "2026-12-24",
-    "date_precision": "week",
+    "date": "2026-12-23",
+    "date_precision": "exact",
     "category": "Legislative",
     "what_happens": "The Senate passed the five-year farm bill 88-9 on Dec. 18, 2026, following the House's 376-43 passage on Dec. 11; trade press reports the President is expected to sign it before Christmas, which would formally enact the bill.",
     "why_watch": "Signature would formally enact the dairy title's five-year reauthorization of dairy support programs (through 2031) and the new mandatory dairy-manufacturer cost/yield reporting requirement tied to Federal Milk Marketing Order pricing, ending nearly eight years without a full farm bill; the effective dates and implementation timeline for the new reporting requirement are the next things to watch for once signed.",
-    "source_url": "https://www.agri-pulse.com/articles/25684-senate-passes-farm-bill-88-9-sends-it-to-trump-for-signature",
-    "status": "upcoming",
+    "source_url": "https://www.cbsnews.com/news/trump-signs-farm-bill/",
+    "status": "resolved",
     "added": "2026-12-18",
-    "resolution": null
+    "resolution": "President Trump signed the Farm, Food and National Security Act of 2026 into law at a Mar-a-Lago ceremony on Dec. 23, 2026, enacting the dairy title's five-year reauthorization (through 2031) and the new mandatory dairy-manufacturer cost/yield reporting requirement tied to FMMO pricing. See companion story in today's digest (2026-12-23-trump-signs-farm-bill-into-law)."
   },
   {
     "id": "ny-sodium-warning-menu-veto-window",
