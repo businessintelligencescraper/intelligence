@@ -470,15 +470,15 @@
   {
     "id": "marler-raw-milk-cheese-petition-fda-filing",
     "title": "Bill Marler files raw milk cheese warning-label citizen petition with FDA",
-    "date": "2026-12-31",
-    "date_precision": "unknown",
+    "date": "2026-12-10",
+    "date_precision": "exact",
     "category": "Regulatory",
-    "what_happens": "Having closed his own public-comment window on the draft Oct. 9, 2026 (see companion resolved watch item), food-safety attorney Bill Marler has said he will revise the petition based on commenter feedback and file it with FDA under 21 CFR 10.30 sometime in October 2026; no exact filing date has been announced, so this entry uses a rough month-end placeholder. Once filed, FDA is required to respond within 180 days. UPDATED Oct. 29 scan: Marler extended his own draft public-comment window a second time -- now closing Friday, Oct. 30, 2026 (not Oct. 9 as originally set) -- per an Oct. 24 blog post responding to reader feedback; the petition (now revised to state the bacteria \"can cause serious illness or death,\" with new appendices showing proposed package/deli-placard/online wording) still had not been filed with FDA as of Oct. 26. Filing now looks more likely mid-November than month-end October; this entry's date is pushed accordingly. UPDATED Nov. 15 scan: no FDA filing confirmed as of today -- the mid-November placeholder has passed with no report of the petition reaching FDA; Marler Blog and food-safety trade coverage show only the October draft/comment-period materials, no assigned FDA docket number. Date pushed to an unknown-precision late-November placeholder pending confirmation. UPDATED Nov. 30 scan: still no FDA filing or docket number confirmed; placeholder rolled forward to Dec. 31 -- no substantive change.",
+    "what_happens": "Having closed his own public-comment window on the draft Oct. 9, 2026 (see companion resolved watch item), food-safety attorney Bill Marler has said he will revise the petition based on commenter feedback and file it with FDA under 21 CFR 10.30 sometime in October 2026; no exact filing date has been announced, so this entry uses a rough month-end placeholder. Once filed, FDA is required to respond within 180 days. UPDATED Oct. 29 scan: Marler extended his own draft public-comment window a second time -- now closing Friday, Oct. 30, 2026 (not Oct. 9 as originally set) -- per an Oct. 24 blog post responding to reader feedback; the petition (now revised to state the bacteria \"can cause serious illness or death,\" with new appendices showing proposed package/deli-placard/online wording) still had not been filed with FDA as of Oct. 26. Filing now looks more likely mid-November than month-end October; this entry's date is pushed accordingly. UPDATED Nov. 15 scan: no FDA filing confirmed as of today -- the mid-November placeholder has passed with no report of the petition reaching FDA; Marler Blog and food-safety trade coverage show only the October draft/comment-period materials, no assigned FDA docket number. Date pushed to an unknown-precision late-November placeholder pending confirmation. UPDATED Nov. 30 scan: still no FDA filing or docket number confirmed; placeholder rolled forward to Dec. 31 -- no substantive change. UPDATED Dec. 23 scan: Bloomberg Government reported Dec. 11, 2026 that the petition was filed with FDA on Thursday, Dec. 10, 2026, citing four E. coli outbreaks since 2024; it asks FDA to require a warning statement on cheese made from unpasteurized milk, to finish its reevaluation of the 60-day aging rule, and to publish raw-milk-cheese sampling data -- it does not ask FDA to ban raw milk cheese or restrict who may buy it. Filing starts FDA's 180-day response clock (due on or about June 8, 2027); see new companion watch item.",
     "why_watch": "The actual FDA filing \u2014 not the draft comment window \u2014 is what starts the agency's 180-day response clock on a first-of-its-kind, category-wide push for a raw-milk-cheese warning label, prompted by the Sierra Nevada Graziers E. coli O26 outbreak; any manufacturer selling aged raw-milk cheese should track the resulting FDA docket once open.",
     "source_url": "https://www.marlerblog.com/files/2026/10/Raw-Milk-Cheese-Petition_CLEAN_10-3-26.pdf",
-    "status": "upcoming",
+    "status": "resolved",
     "added": "2026-10-09",
-    "resolution": null
+    "resolution": "Filed with FDA on Dec. 10, 2026 (reported by Bloomberg Government Dec. 11), under 21 CFR 10.30, after Marler revised the draft following public comment. FDA's 180-day response deadline is now tracked as a separate watch item."
   },
   {
     "id": "fda-salt-substitutes-dairy-objection-window",
@@ -752,5 +752,18 @@
     "status": "resolved",
     "added": "2026-12-19",
     "resolution": "Signed by Gov. Hochul around Dec. 20, 2026 (S.428A/A.5207A), making NY the first state to mandate sodium warning icons on chain restaurant menus."
+  },
+  {
+    "id": "marler-raw-milk-cheese-petition-fda-response-deadline",
+    "title": "FDA's 180-day statutory response deadline on the raw-milk-cheese warning-label citizen petition",
+    "date": "2027-06-08",
+    "date_precision": "exact",
+    "category": "Regulatory",
+    "what_happens": "Food-safety attorney Bill Marler's citizen petition asking FDA to require a warning statement on cheese made from unpasteurized milk was filed with FDA on Dec. 10, 2026 (21 CFR 10.30), starting the agency's 180-day clock to grant, deny, or otherwise respond. That clock runs out on or about June 8, 2027; FDA can also simply miss the deadline without immediate consequence, as it does on many petitions.",
+    "why_watch": "Would be the first FDA-mandated warning label specific to a cheese category, prompted by the Sierra Nevada Graziers E. coli O26 outbreak; any manufacturer selling aged raw-milk cheese should track FDA's response (grant, deny, or further delay).",
+    "source_url": "https://news.bgov.com/health-law-and-business/raw-milk-cheese-fda-warning-label-sought-after-e-coli-outbreaks",
+    "status": "upcoming",
+    "added": "2026-12-23",
+    "resolution": null
   }
 ]
