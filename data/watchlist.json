@@ -195,19 +195,6 @@
     "resolution": "Comment period closed as scheduled Oct. 9, 2026 (Federal Register Document 2026-18317, 91 FR 57284). EPA and the Army Corps took further public input on the supplemental definitional questions (the \"relatively permanent\" and \"continuous surface water connection\" standards) on top of the roughly 220,000 comments already received on the November 2025 proposal. No extension was reported and no final rule has been published yet; the agencies have said they are working toward a \"durable final rule.\""
   },
   {
-    "id": "us-canada-dairy-import-ban-effective",
-    "title": "US import ban on certain Canadian dairy, alcohol and motorcycles takes effect",
-    "date": "2026-09-29",
-    "date_precision": "exact",
-    "category": "Regulatory",
-    "what_happens": "President Trump signed proclamations under Section 338 on Sept. 8, 2026 banning imports of certain Canadian dairy products (including whey), most alcoholic beverages, motorcycles and molasses, citing Canada's continued failure to remove discrimination against US dairy commerce; the ban takes effect three weeks later, on Sept. 29, 2026. It follows Canada's own dollar-for-dollar retaliatory tariffs, which took effect Sept. 8. UPDATED Sept. 10 scan: in a national address the evening of Sept. 9, PM Carney called Canada's own retaliatory tariffs necessary to protect Canadian workers and industry but said \"I don't believe in escalating the conflict. That's not constructive,\" and pointed to diversifying trade away from the US rather than signaling further retaliatory measures against the new import ban; no new Canadian counter-action or resumed-talks date has been announced. UPDATED Sept. 10 (evening scan): IDFA issued a statement quantifying exposure \u2014 the US imported more than $35 million in whey products from Canada last year \u2014 while reiterating support for resolving the underlying dairy trade concerns through negotiation rather than an import ban. UPDATED Sept. 11 (evening scan): Speaking to reporters in Banff at a two-day cabinet retreat, PM Carney said Canada is \"still studying\" the new import ban and deciding whether to adjust its own retaliatory tariffs in response, characterizing the measures as \"relatively modest\" compared with earlier US trade actions against Canada \u2014 a signal of continued restraint rather than escalation. No new Canadian counter-action, adjustment to Canada's existing retaliatory tariffs, or resumed-talks date has been announced. UPDATED Sept. 27 scan: CNN Business reports Canadian whey protein manufacturers are already feeling the strain two days ahead of the effective date \u2014 Fit Foods LP's CEO said the company borrowed money to stockpile six months of whey inventory, and the Canadian Health Food Association's president said substitutes like pea protein aren't easy swaps; no negotiated resolution or new Canadian counter-action has been reported.",
-    "why_watch": "Would cut off importation of Canadian-origin whey and other dairy ingredients some US processors rely on, adding sourcing risk on top of the existing 50%/25% tariff regime; Carney's Sept. 9 comments read as measured rather than escalatory, but watch for whether that holds or a last-minute negotiated resolution emerges before the Sept. 29 effective date. IDFA's $35M whey-import figure gives a concrete scale reference for the exposure. The Sept. 27 CNN reporting shows real-world stockpiling and substitution strain already materializing among Canadian suppliers ahead of the deadline.",
-    "source_url": "https://www.whitehouse.gov/presidential-actions/2026/09/excluding-certain-canadian-products-from-importation-into-the-united-states-in-response-to-continued-discrimination-against-the-commerce-of-the-united-states-with-respect-to-dairy/",
-    "status": "resolved",
-    "added": "2026-09-09",
-    "resolution": "Took effect as scheduled at 12:01 a.m. ET Sept. 29, 2026: Canadian-origin whey protein concentrates, dried whey, fluid whey, modified whey and other affected dairy products are now barred from importation, alongside most alcoholic beverages, motorcycles and molasses, with no USMCA exemption. No last-minute deal or new Canadian counter-action was announced beforehand; Canadian whey processors had already reported stockpiling and substitution strain ahead of the deadline (see companion Sept. 27 story)."
-  },
-  {
     "id": "ca-sb343-truth-in-recycling-effective",
     "title": "California SB 343 'Truth in Recycling' labeling restrictions \u2014 scheduled effective date",
     "date": "2026-10-04",
@@ -678,15 +665,15 @@
   {
     "id": "ca-sb54-pro-plan-decision",
     "title": "CalRecycle decision on Circular Action Alliance's SB 54 Program Plan",
-    "date": "2027-01-01",
+    "date": "2026-12-28",
     "date_precision": "exact",
     "category": "Sustainability",
     "what_happens": "Circular Action Alliance (California's sole registered packaging producer responsibility organization) submitted its revised SB 54 Program Plan to CalRecycle on Oct. 13, 2026 after public comment. State regulations gave CalRecycle roughly 75 days to approve, conditionally approve, or reject the plan, a window landing around late December. UPDATED Dec. 28 scan: the ~Dec. 28 estimated decision window has passed with no CalRecycle approval, conditional approval or rejection publicly reported; date moved to SB 54's hard Jan. 1, 2027 implementation date, which is now the operative date to watch regardless of whether a formal plan decision has issued.",
     "why_watch": "SB 54 is the broadest of the seven state packaging-EPR laws and reaches all packaging placed on the California market, including dairy tubs, cups and cartons; a rejection, conditional approval, or continued silence so close to the Jan. 1, 2027 start date would create compliance uncertainty for producers nationally, since California's program plan sets practical requirements many manufacturers apply across their US packaging.",
     "source_url": "https://www.wastedive.com/news/circular-action-alliance-submits-revised-california-program-plan-sb54/832994/",
-    "status": "upcoming",
+    "status": "resolved",
     "added": "2026-12-14",
-    "resolution": null
+    "resolution": "CalRecycle conditionally approved Circular Action Alliance's SB 54 program plan on Dec. 28, 2026, identifying roughly 114 conditions CAA has one year to resolve (with monthly progress updates required). Only the plan sections approved without conditions may be implemented for now; the law's broader compliance start date of Jan. 1, 2027 is unchanged, but which specific obligations are enforceable immediately versus still pending remains to be clarified as CAA works through the conditions."
   },
   {
     "id": "farm-bill-trump-signature-window",
