@@ -700,5 +700,18 @@
     "status": "upcoming",
     "added": "2026-12-23",
     "resolution": null
+  },
+  {
+    "id": "fda-red-no3-food-compliance-deadline",
+    "title": "FDA compliance deadline for food manufacturers to stop using Red No. 3",
+    "date": "2027-01-15",
+    "date_precision": "exact",
+    "category": "Regulatory",
+    "what_happens": "FDA's January 2025 final rule revoking authorization of FD&C Red No. 3 in food gives food manufacturers until Jan. 15, 2027 to reformulate or remove it from products; ingested-drug makers have until Jan. 18, 2028. Food containing the dye after the deadline is considered adulterated. FDA has publicly encouraged manufacturers to complete reformulation ahead of the deadline rather than waiting for it. California's AB 418 separately bans Red No. 3 in food sold in the state effective Jan. 1, 2027.",
+    "why_watch": "Applies to any colored dairy product still using Red No. 3 (flavored milks, yogurts, ice cream and novelties); the deadline lands in the middle of this scan cycle, so watch for late reformulation problems, shortages, or enforcement actions as it arrives.",
+    "source_url": "https://www.fda.gov/food/hfp-constituent-updates/fda-revoke-authorization-use-red-no-3-food-and-ingested-drugs",
+    "status": "upcoming",
+    "added": "2027-01-01",
+    "resolution": null
   }
 ]
