@@ -1,5 +1,18 @@
 [
   {
+    "id": "fda-dairy-soi-revocation-effective-date",
+    "title": "Effective date for FDA's final rule revoking standards of identity for 12 dairy products",
+    "date": "2027-02-16",
+    "date_precision": "week",
+    "category": "Regulatory",
+    "what_happens": "FDA's final rule revoking standards of identity for 12 dairy products (acidified milk, goat's milk ice cream, mellorine and others), published in the Dec. 22, 2026 Federal Register, takes effect roughly 60 days after publication. Secondary trade-press reporting gives effective dates of either Feb. 16 or Feb. 22, 2027; the two have not been reconciled against the Federal Register text itself, so this entry uses 'week' precision pending confirmation.",
+    "why_watch": "Once effective, manufacturers gain formulation flexibility for these 12 categories and the compositional baseline other companies' products and private-label claims are measured against changes; worth a compliance/labeling-team check as the date nears, and worth confirming the exact date against the Federal Register text.",
+    "source_url": "https://www.food-safety.com/articles/12132-fda-revokes-standards-of-identity-for-12-dairy-products",
+    "status": "upcoming",
+    "added": "2027-01-01",
+    "resolution": null
+  },
+  {
     "id": "ny-gras-veto-window",
     "title": "New York Governor's decision on the GRAS ingredient-disclosure bill",
     "date": "2026-11-20",
