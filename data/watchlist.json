@@ -13,6 +13,19 @@
     "resolution": null
   },
   {
+    "id": "fda-dairy-soi-revocation-objection-deadline",
+    "title": "Deadline to file objections to FDA's dairy standards-of-identity revocation",
+    "date": "2027-01-21",
+    "date_precision": "exact",
+    "category": "Regulatory",
+    "what_happens": "Under Docket FDA-2025-N-1225, anyone adversely affected by the Dec. 22, 2026 final rule revoking standards of identity for 12 dairy products may file written objections (and request a hearing) with FDA by Jan. 21, 2027, via Regulations.gov. This is separate from, and precedes, the rule's own effective date tracked in the companion watch item above.",
+    "why_watch": "The objection window is the only formal avenue to contest the rule's scope or specific product categories before it takes effect; relevant for any compliance/legal review of whether to weigh in.",
+    "source_url": "https://www.food-safety.com/articles/12132-fda-revokes-standards-of-identity-for-12-dairy-products",
+    "status": "upcoming",
+    "added": "2027-01-01",
+    "resolution": null
+  },
+  {
     "id": "ny-gras-veto-window",
     "title": "New York Governor's decision on the GRAS ingredient-disclosure bill",
     "date": "2026-11-20",
